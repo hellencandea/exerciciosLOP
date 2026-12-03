@@ -1,0 +1,15 @@
+# Declarar variáveis
+
+inteiro resultadofinal
+
+#Receber valores
+ler(resultadofinal)
+
+
+# Verificar 
+se resultadofinal >=7:
+    escrever("Aprovado")
+senão se resultadofinal < 7 e resultadofinal >= 5:
+    escrever("Recuperação")
+senão se resultadofinal < 5:
+    escrever("Reprovado")

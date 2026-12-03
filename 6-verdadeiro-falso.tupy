@@ -1,0 +1,11 @@
+# Declarar variáveis
+lógico A <- falso
+lógico B <- falso
+
+# Verificar se A é positivo
+se A=verdadeiro e B=verdadeiro:
+    escrever("Os valores são VERDADEIROS")
+senão se A!=B:
+    escrever("Os valores são DIVERGENTES")
+senão:
+    escrever("Os valores são FALSOS")

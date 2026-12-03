@@ -1,0 +1,21 @@
+# Declarar variáveis
+
+real resultadofinal
+
+#Receber valores
+
+ler(resultadofinal)
+
+# Verificar 
+    
+se resultadofinal >=7.0 e resultadofinal <=10.0 :
+    escrever("Aprovado.")
+    
+senão se resultadofinal >= 5.0 e resultadofinal<=6.9:
+    escrever("Recuperação.")
+    
+senão se resultadofinal <= 5.0 e resultadofinal >= 0 :
+    escrever("Reprovado.")
+
+senão:
+    escrever("Insira um valor válido.")

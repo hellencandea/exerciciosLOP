@@ -1,0 +1,11 @@
+# Declarar variáveis
+inteiro A
+
+#Receber valores
+ler(A)
+
+# Verificar 
+se A mod 2=0:
+    escrever("Par, valor: ", A+5)
+senão:
+    escrever("Impar, valor: ", A+8)

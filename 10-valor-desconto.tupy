@@ -1,0 +1,21 @@
+# Declarar variáveis
+
+real valor
+real desconto
+
+#Receber valores
+
+ler(valor)
+
+# Verificar 
+    
+se valor > 100.0:
+    desconto <- valor-(valor/10)
+    escrever("Desconto de 10%, ficará: ", desconto)
+     
+senão se valor > 0.0:
+    desconto <- valor-(valor/20)
+    escrever("Desconto de 5%, ficará", desconto)
+    
+senão:
+    escrever("Insira outro valor")

@@ -1,0 +1,14 @@
+# Declarar variáveis
+inteiro A
+inteiro B
+
+# Entrada de dados
+ler(A)
+
+# Verificar se A é positivo
+se A >= 0 :
+    B <- A * 2
+    escrever("O número é positivo. Dobro:", B)
+senão:
+    B <- A * 3
+    escrever("O número é negativo. Triplo:", B)
